@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,6 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SeyedAli MirHosseini — Portfolio</title>
   <link rel="stylesheet" href="styles.css">
+  
+  <style>
+    .project-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+  </style>
 </head>
 
 <body>
@@ -15,16 +26,17 @@
 
   <div class="topnav">
     <div class="topnav-left">
-      <!-- one-page anchors (still single page) -->
       <a href="#video">Video</a>
       <a href="#audio">Audio</a>
+      <a href="#3d">3D Projects</a>
       <a href="#about">About</a>
       <a href="cv.html">CV</a>
       <a href="bio.html">Bio</a>
     </div>
 
     <div class="topnav-right">
-      <button onclick="toggleDarkMode()" class="navBtn" style="cursor:pointer; padding:10px 12px; border-radius:8px; border:none;">
+      <button onclick="toggleDarkMode()" class="navBtn"
+        style="cursor:pointer; padding:10px 12px; border-radius:8px; border:none;">
         Toggle Dark Mode
       </button>
       <a href="#contact">Contact</a>
@@ -32,24 +44,32 @@
   </div>
 
   <div class="main">
-    <!-- LEFT COLUMN: main portfolio content -->
+
+    <!-- LEFT COLUMN -->
     <div class="leftcolumn">
+
       <!-- VIDEO -->
       <div class="card" id="video">
         <h2>Video Reel</h2>
         <h5>Chernobyl</h5>
 
-        <!-- Google Drive embedded video -->
-        <iframe src="https://drive.google.com/file/d/11-lYN3zBPNLdBRp5orEwMWgufSTCn3Au/preview" width="100%" height="400" allow="autoplay" allowfullscreen style="border-radius: 10px;"></iframe>
-
+        <iframe
+          src="https://drive.google.com/file/d/11-lYN3zBPNLdBRp5orEwMWgufSTCn3Au/preview"
+          width="100%"
+          height="400"
+          allow="autoplay"
+          allowfullscreen
+          style="border-radius: 10px;">
+        </iframe>
       </div>
 
       <!-- AUDIO -->
       <div class="card" id="audio">
         <h2>Audio Work</h2>
         <h5>Echoes of The Past</h5>
+
         <audio controls>
-          <source src="media/Echoes of The Past.mp3" type="audio/wav">
+          <source src="media/Echoes of The Past.mp3" type="audio/mpeg">
         </audio>
 
         <p>
@@ -57,63 +77,125 @@
         </p>
       </div>
 
+      <!-- 3D MODELLING -->
+      <div class="card" id="3d">
+        <h2>3D Modelling & Blender Projects</h2>
+
+        <h5>Moon Tea — 3D Environment Design</h5>
+
+        <img
+          src="images/mooncafe.png"
+          alt="Moon Tea 3D environment created in Blender"
+          class="project-image"
+        >
+
+        <p>
+          Moon Tea is a 3D environment created using Blender.
+          The project explores environment modelling, materials,
+          lighting, composition and rendering.
+        </p>
+
+        <p><strong>Software:</strong> Blender</p>
+
+        <p>
+          <strong>Skills:</strong>
+          3D Modelling, Materials, Lighting and Rendering
+        </p>
+      </div>
+
       <!-- CONTACT -->
       <div class="card" id="contact">
         <h2>Contact</h2>
+
         <p>
-          Email: <a href="mailto:ali.mirhoseini83@gmail.com">ali.mirhoseini83@gmail.com</a><br>
-          Discord: <a href="https://discordapp.com/users/venoos69">venoos69</a><br>
+          Email:
+          <a href="mailto:ali.mirhoseini83@gmail.com">
+            ali.mirhoseini83@gmail.com
+          </a>
+          <br>
+
+          Discord:
+          <a href="https://discordapp.com/users/venoos69">
+            venoos69
+          </a>
         </p>
       </div>
+
     </div>
 
-    <!-- RIGHT COLUMN: sidebar -->
+    <!-- RIGHT COLUMN -->
     <div class="rightcolumn">
+
+      <!-- ABOUT -->
       <div class="card" id="about">
         <h2>About Me</h2>
 
-
         <p>
-          Hi, I’m <strong>SeyedAli MirHosseini</strong>. I create <em>audio + video</em> projects focused on nature and cities.
+          Hi, I'm <strong>SeyedAli MirHosseini</strong>.
+          I create <em>audio, video and 3D projects</em>
+          focused on nature, cities and digital creativity.
         </p>
       </div>
 
+      <!-- SKILLS -->
       <div class="card">
         <h3>Skills</h3>
+
         <ul>
-          <li>Editing</li>
-          <li>Sound design</li>
+          <li>Video Editing</li>
+          <li>Sound Design</li>
           <li>Recording</li>
           <li>Photography</li>
+          <li>3D Modelling</li>
           <li>Content Creation</li>
         </ul>
       </div>
 
+      <!-- TOOLS -->
       <div class="card">
         <h3>Tools</h3>
+
         <ol>
-          <li> DaVinci</li>
-          <li> Reaper</li>
+          <li>DaVinci Resolve</li>
+          <li>Reaper</li>
+          <li>Blender</li>
         </ol>
       </div>
 
+      <!-- CURRENT OCCUPATION -->
       <div class="card">
-        <h3>Current occupation</h3>
-        <img src="images/yorku.png" alt="Uni image" style="width: 100%; height: auto; max-width: 330px; max-height: 330px; border-radius: 8px; object-fit: cover; margin: 10px auto; display: block;">
+        <h3>Current Occupation</h3>
+
+        <img
+          src="images/yorku.png"
+          alt="York University"
+          style="width: 100%; height: auto; max-width: 330px;
+          max-height: 330px; border-radius: 8px;
+          object-fit: cover; margin: 10px auto; display: block;"
+        >
       </div>
+
     </div>
   </div>
 
+  <!-- FOOTER -->
   <div class="footer">
-    <h2 id="footerHeader">Footer</h2>
-    <button onclick="updateFooter()">Update Footer Text</button>
+    <h2 id="footerHeader">Portfolio</h2>
+
+    <button onclick="updateFooter()">
+      Update Footer Text
+    </button>
+
     <p style="margin:10px 0 0;">
       <small>Built by SeyedAli MirHosseini</small>
     </p>
   </div>
 
-  <!-- Fullscreen overlay -->
-  <div class="fullscreen-overlay" id="fullscreenOverlay" onclick="hideOverlay()">
+  <!-- FULLSCREEN OVERLAY -->
+  <div class="fullscreen-overlay"
+       id="fullscreenOverlay"
+       onclick="hideOverlay()">
+
     <img src="" alt="Fullscreen Image" id="fullscreenImage" />
   </div>
 
@@ -121,7 +203,7 @@
     function updateFooter() {
       let element = document.getElementById('footerHeader');
       element.textContent = 'Thanks for visiting my portfolio!';
-      element.style.color = 'red'; // demonstrates changing CSS property
+      element.style.color = 'red';
     }
 
     function toggleDarkMode() {
@@ -131,7 +213,6 @@
     function showFullScreenImage(element) {
       let overlay = document.getElementById('fullscreenOverlay');
 
-      // take background-image: url("...") and slice out the URL
       let bgImage = element.style.backgroundImage.slice(5, -2);
 
       let image = document.getElementById('fullscreenImage');
@@ -145,5 +226,6 @@
       overlay.style.display = 'none';
     }
   </script>
+
 </body>
 </html>
